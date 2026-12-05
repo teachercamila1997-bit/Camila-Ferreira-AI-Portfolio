@@ -45,9 +45,6 @@ A computer vision project focused on license-plate detection.
 
 Documentation of my PiDog assembly and motion testing with a Raspberry Pi 5 and Robot HAT.
 
-[Robotics Labs](https://github.com/teachercamila1997-bit/Robotics-Labs)
-
-Coursework and hands-on robotics lab work.
 
 ### 📚 Computational Linguistics
 
