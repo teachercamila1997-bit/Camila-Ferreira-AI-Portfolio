@@ -34,6 +34,7 @@ A group project using data preparation and classification models to study stroke
 Course notebooks and projects exploring computer vision concepts and techniques.
 
 [PlateVision Midterm Project](https://github.com/teachercamila1997-bit/PlateVision-Midterm-Blueprint)
+[PlateVision Final Project](https://github.com/teachercamila1997-bit/PlateVision-Final) 
 
 A computer vision project focused on license-plate detection.
 
